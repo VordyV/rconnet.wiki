@@ -83,34 +83,34 @@ _property_ Getter. Returns a list of objects of all players.
 ### run_next_level
 Launches the next map.
 
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ### run_level
 Direct launch of the map. It requires the name, type, and size of the map to run it. It is usually used if the map is not in the list.
 
 * **Attributes:** name: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str), game_mode: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str), size: [_**Int**_](https://docs.python.org/3/library/functions.html#int)
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ### current_level
 The number of the current map in the list.
 
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ### set_next_level
 Place the next map according to its ID in the list.
 
 * **Attributes:** id: [_**Str**_](https://docs.python.org/3/library/functions.html#int)
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ### restart_map
 Restarts the current round.
 
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ### say
 Sends a message to the chat that is visible to all players.
 
 * **Attributes:** message: [_**Str**_](https://docs.python.org/3/library/functions.html#int)
-* **Return: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ***
