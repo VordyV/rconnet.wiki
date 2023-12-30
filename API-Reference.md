@@ -1,8 +1,8 @@
 The Rconnet API will be described here
 
 ***
-_class_ 
-## rconnet.rconbf2142.default.Default()
+_class_ rconnet.rconbf2142.default.Default
+## Default
 **Default(** _address: str, password: int, port: int=4711, reconnect: bool=True, debug: bool=True, debug_format:str="%(levelname)s:%(message)s", debug_level:object=logging.DEBUG_ **)**
 
 > **Parameters:**
