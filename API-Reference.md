@@ -30,6 +30,9 @@ _class_
 > * **set_next_level**
 > * **restart_map**
 > * **say**
+\
+
+_Methods_
 
 ### log
 Print client events to the console. It works if the debug attribute = True 
