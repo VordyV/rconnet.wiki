@@ -93,7 +93,7 @@ _class_ rconnet.rconbf2142.default.Default([TCPClient](#TCPClient))
 ### users
 _property_ Getter. Returns a list of all connected clients to the RCON server.
 
-* **Return:** [_**List**_](https://docs.python.org/3/library/stdtypes.html#list)
+* **Return:** [_**List**_](https://docs.python.org/3/library/stdtypes.html#list) _(type, address, port)_
 
 ### players
 _property_ Getter. Returns a list of objects of all players.
