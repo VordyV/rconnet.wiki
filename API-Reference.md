@@ -25,7 +25,7 @@ _class_ rconnet.rconbf2142.tcpclient.TCPClient()
 > * **close**
 > * **rcon_invoke**
 
-### log
+### log()
 Print client events to the console. It works if the debug attribute = True 
 
 * **Attributes:** _* - variable number of arguments_
@@ -37,27 +37,27 @@ _property_ Setter and getter. Returns or sets the client status.
 * **Attributes:** status: _**TCPClientStatuses**_
 * **Return:** _**TCPClientStatuses**_
 
-### start
+### start()
 Creates a connection with the server.
 
 * **Return:** [_**Bool**_](https://docs.python.org/3/library/functions.html#bool)
 
-### pre_init
+### pre_init()
 Called by the _start_ method upon successful connection to the server.
 
 * **Return:** _**None**_
 
-### is_closed
+### is_closed()
 Indicates whether the connection to the server is closed.
 
 * **Return:** [_**Bool**_](https://docs.python.org/3/library/functions.html#bool)
 
-### close
+### close()
 If the connection is active, it will close the socket.
 
 * **Return:** _**None**_
 
-### rcon_invoke
+### rcon_invoke()
 One of the main methods. Responsible for interacting with the server, sends commands and returns the result.
 
 * **Attributes:** command: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
@@ -112,38 +112,53 @@ _property_ Getter. Returns a list of objects of all players.
 
 * **Return:** _**Player**_
 
-### run_next_level
+### run_next_level()
 Launches the next map.
 
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### run_level
+### run_level()
 Direct launch of the map. It requires the name, type, and size of the map to run it. It is usually used if the map is not in the list.
 
 * **Attributes:** name: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str), game_mode: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str), size: [_**Int**_](https://docs.python.org/3/library/functions.html#int)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### current_level
+### current_level()
 The number of the current map in the list.
 
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### set_next_level
+### set_next_level()
 Place the next map according to its ID in the list.
 
 * **Attributes:** id: [_**Str**_](https://docs.python.org/3/library/functions.html#int)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### restart_map
+### restart_map()
 Restarts the current round.
 
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### say
+### say()
 Sends a message to the chat that is visible to all players.
 
 * **Attributes:** message: [_**Str**_](https://docs.python.org/3/library/functions.html#int)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+
+### settings
+Settings Manager.
+
+* **Return:** _**Settings**_
+
+### maplist
+Maplist Manager.
+
+* **Return:** _**Maplist**_
+
+### banmanager
+Banmanager manager
+
+* **Return:** _**Banmanager**_
 
 ***
 
@@ -165,19 +180,42 @@ _class_ rconnet.rconbf2142.default.Player()
 > * **ban**
 > * **ban_key**
 
-### kick
+### kick()
 Kicks the player from the server.
 
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### ban
+### ban()
 Ban the address for a certain period. By default, the period is permanent
 
 * **Attributes:** period="perm": [_**Str**_](https://docs.python.org/3/library/functions.html#int)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
-### ban_key
+### ban_key()
 Ban the key for a certain period. By default, the period is permanent
 
 * **Attributes:** period="perm": [_**Str**_](https://docs.python.org/3/library/functions.html#int)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+
+### id
+The ID of the player in the game
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
+
+### nick
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
+
+### key
+The unique user ID is key.
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
+
+### address
+It has the IPv4 format
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
+
+### port
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
