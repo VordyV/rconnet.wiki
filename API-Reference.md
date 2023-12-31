@@ -1,10 +1,11 @@
 The Rconnet API will be described here
 
 ***
-## Default
-_class_ rconnet.rconbf2142.default.Default
 
-**Default(** _address: str, password: int, port: int=4711, reconnect: bool=True, debug: bool=True, debug_format:str="%(levelname)s:%(message)s", debug_level:object=logging.DEBUG_ **)**
+## TCPClient
+_class_ rconnet.rconbf2142.tcpclient.TCPClient()
+
+**TCPClient(** _address: str, password: int, port: int=4711, reconnect: bool=True, debug: bool=True, debug_format:str="%(levelname)s:%(message)s", debug_level:object=logging.DEBUG_ **)**
 
 > **Parameters:**
 > * **address** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str). IPv4 server address
@@ -23,15 +24,6 @@ _class_ rconnet.rconbf2142.default.Default
 > * **is_closed**
 > * **close**
 > * **rcon_invoke**
-> * _property_ **users**
-> * _property_ **players**
-> * **run_next_level**
-> * **run_level**
-> * **current_level**
-> * **set_next_level**
-> * **restart_map**
-> * **say**
-
 
 ### log
 Print client events to the console. It works if the debug attribute = True 
@@ -70,6 +62,33 @@ One of the main methods. Responsible for interacting with the server, sends comm
 
 * **Attributes:** command: [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str)
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+
+***
+
+## Default
+_class_ rconnet.rconbf2142.default.Default([TCPClient](#TCPClient))
+> _[TCPClient](#TCPClient) parent class_
+
+**Default(** *args, **kwargs **)**
+
+> **Parameters:**
+> * **address** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str). IPv4 server address
+> * **password** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str).
+> * **port** - Data type [_**integer**_](https://docs.python.org/3/library/functions.html#int). The default port is 4711
+> * **reconnect** - Data type [_**boolean**_](https://docs.python.org/3/library/functions.html#bool). At the time of the first version, it does not work. It is responsible for auto-connection when the connection is disconnected. The client will reconnect itself if the parameter is True.
+> * **debug** - Data type [_**boolean**_](https://docs.python.org/3/library/functions.html#bool). Print event messages to the console, such as connection, loss of connection, sending data, receiving, etc.
+> * **debug_format** - Data type [_**string**_](https://docs.python.org/3/library/logging.html#logrecord-attributes). The format can be any. To understand which format is possible, you can check the documentation of the logging module
+> * **debug_level** Data type [_**logging**_](https://docs.python.org/3/library/logging.html#logging-levels). 
+
+> **Methods:**
+> * _property_ **users**
+> * _property_ **players**
+> * **run_next_level**
+> * **run_level**
+> * **current_level**
+> * **set_next_level**
+> * **restart_map**
+> * **say**
 
 ### users
 _property_ Getter. Returns a list of all connected clients to the RCON server.
