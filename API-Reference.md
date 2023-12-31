@@ -65,6 +65,18 @@ One of the main methods. Responsible for interacting with the server, sends comm
 
 ***
 
+# TCPClientStatuses
+_class_ rconnet.rconbf2142.tcpclient.TCPClientStatuses()
+
+**TCPClient()**
+
+> **Fields:**
+> * **DISABLED**
+> * **CONNECTED**
+> * **RECONNECTING**
+
+***
+
 # Default
 _class_ rconnet.rconbf2142.default.Default([TCPClient](#TCPClient))
 > _[TCPClient](#TCPClient) parent class_
@@ -134,3 +146,38 @@ Sends a message to the chat that is visible to all players.
 * **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
 
 ***
+
+# Player
+_class_ rconnet.rconbf2142.default.Player()
+
+**Player(** client, id, nick, key=None, address=None, port=None, **kwargs **)**
+
+> **Parameters:**
+> * **client** - Data type [_**TCPClient**_](#TCPClient)
+> * **id** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str). ID in the game.
+> * **nick** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str).
+> * **key** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str).
+> * **address** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str).
+> * **port** - Data type [_**string**_](https://docs.python.org/3/library/stdtypes.html#str).
+
+> **Methods:**
+> * **kick**
+> * **ban**
+> * **ban_key**
+
+### kick
+Kicks the player from the server.
+
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+
+### ban
+Ban the address for a certain period. By default, the period is permanent
+
+* **Attributes:** period="perm": [_**Str**_](https://docs.python.org/3/library/functions.html#int)
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
+
+### ban_key
+Ban the key for a certain period. By default, the period is permanent
+
+* **Attributes:** period="perm": [_**Str**_](https://docs.python.org/3/library/functions.html#int)
+* **Return:** [_**Str**_](https://docs.python.org/3/library/stdtypes.html#str) If the response came empty, it will return _None_.
