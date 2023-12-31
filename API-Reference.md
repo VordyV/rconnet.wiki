@@ -2,7 +2,7 @@ The Rconnet API will be described here
 
 ***
 
-## TCPClient
+# TCPClient
 _class_ rconnet.rconbf2142.tcpclient.TCPClient()
 
 **TCPClient(** _address: str, password: int, port: int=4711, reconnect: bool=True, debug: bool=True, debug_format:str="%(levelname)s:%(message)s", debug_level:object=logging.DEBUG_ **)**
@@ -65,7 +65,7 @@ One of the main methods. Responsible for interacting with the server, sends comm
 
 ***
 
-## Default
+# Default
 _class_ rconnet.rconbf2142.default.Default([TCPClient](#TCPClient))
 > _[TCPClient](#TCPClient) parent class_
 
