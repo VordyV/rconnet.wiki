@@ -7,8 +7,16 @@ At the time of the first version, only the default version of the admin script i
 ```python
 from rconnet.rconbf2142.default import Default
 
-with Default("127.0.0.1", "super123") as rcon:
-    name = rcon.settings.server_name()
-    print(name)
-    # Battlefield 2142
+address, password, port = ("127.0.0.1", "super123", 4711)
+
+with Default(address, password, port=port) as rcon:
+    print("Connected.")
+    while True:
+        try:
+            command = input("")
+            print(rcon.rcon_invoke(command))
+        except Exception as error:
+            print(error)
+            break
+print("Bye")
 ```
