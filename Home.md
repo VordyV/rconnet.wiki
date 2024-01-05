@@ -4,6 +4,7 @@ The answer to the question "Why do we need this module at all, there is nothing 
 At the time of the first version, only the default version of the admin script is supported.
 
 ### A simple example
+Below is an example of the simplest program for sending commands through the console and displaying the results.
 ```python
 from rconnet.rconbf2142.default import Default
 
